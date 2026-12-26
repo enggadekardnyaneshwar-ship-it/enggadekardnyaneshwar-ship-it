@@ -1,16 +1,90 @@
-## Hi there 👋
+# Hey, I'm Dnyaneshwar Gadekar 👋
 
-<!--
-**enggadekardnyaneshwar-ship-it/enggadekardnyaneshwar-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Computer Engineering Student | Developer | Problem Solver
 
-Here are some ideas to get you started:
+😇 Building meaningful things through code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Computer Engineering student passionate about software development, problem-solving, and exploring new technologies. I enjoy learning how things work and turning ideas into practical projects.
+
+- 🎓 Pursuing Computer Engineering (2029)
+- 💻 Interested in Backend & Full-Stack Development
+- 🤖 Exploring Artificial Intelligence and AI-powered applications
+- 🌱 Currently learning C++ DSA and strengthening my development skills
+- 🚀 Believe in learning by building real-world projects
+
+---
+
+## 💻 Tech Stack & Skills
+
+**Programming Languages**
+- Python
+- C++
+- C
+
+**Web Development**
+- HTML
+- CSS
+- JavaScript (Exploring)
+
+**Tools & Technologies**
+- Git & GitHub
+- VS Code
+- Vercel
+
+**Currently Exploring**
+- Data Structures & Algorithms
+- Backend Development
+- FastAPI
+- Databases
+- AI Integration
+
+---
+
+## 🚀 Projects
+
+### 🌐 Personal Portfolio
+My personal portfolio showcasing my introduction, skills and development journey.
+
+🔗 [Visit Portfolio](https://my-portfolio-dnyaneshwar1521.vercel.app/)
+
+### 🎓 Smart College App
+Exploring an idea for a smart college platform featuring:
+- Smart Timetable
+- Attendance Tracker
+- Notice Board
+- Study Hub
+- AI College Assistant
+- Complaint Reporting
+
+---
+
+## 📚 Currently Learning
+
+- C++ and Data Structures & Algorithms
+- Backend Development with Python
+- Database Management
+- Git and GitHub workflows
+- Full-Stack Development
+- Practical AI Integration
+
+---
+
+## 🏆 Certifications
+
+- GCC-TBC Typing Certificate
+
+---
+
+## 🤝 Let's Connect
+
+- 🌐 **Portfolio:** https://my-portfolio-dnyaneshwar1521.vercel.app/
+- 💼 **LinkedIn:** https://www.linkedin.com/in/dnyaneshwar-gadekar-319260386 
+- 📧 **Email:** eng.gadekardnyaneshwar@gmail.com
+
+---
+
+### 💡 My Philosophy
+
+**Code. Build. Learn. Repeat.** 🚀
+
+*Always curious. Always learning. Always building.*
